@@ -162,7 +162,7 @@ jobs:
 Allows to configure the regex to define which environment variables are passed to the renovate container.
 See [Passing other environment variables](#passing-other-environment-variables) section for more details.
 
-## `mount-docker-socket`
+### `mount-docker-socket`
 
 Default to `false`. If set to `true` the action will mount the Docker socket
 inside the renovate container so that the commands can use Docker. Can be useful
@@ -247,7 +247,7 @@ jobs:
 ### `renovate-version`
 
 The Renovate version to use.
-If omitted the action will use the [`default version`](./action.yml#L28) Docker tag.
+If omitted the action will use the [`default version`](./action.yml#L32) Docker tag.
 Check [the available tags on Docker Hub](https://hub.docker.com/r/renovate/renovate/tags).
 
 This sample will use `ghcr.io/renovatebot/renovate:45.6.3` image.
