@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: 📥 Setup Node.js
@@ -36,6 +37,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
           show-progress: false
           filter: blob:none # we don't need all blobs, only the full tree
 
@@ -53,6 +55,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: 📥 Setup Node.js
@@ -70,6 +73,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: Run zizmor
@@ -93,6 +97,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: 📥 Setup Node.js
@@ -148,6 +153,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: Validate Renovate configuration
@@ -173,7 +179,7 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Checkout
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@v7.0.1 # zizmor: ignore[artipacked] pushes the release branch
         with:
           fetch-depth: 0 # required for semantic release
           ref: 'release'
