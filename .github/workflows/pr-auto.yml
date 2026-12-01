@@ -12,7 +12,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - uses: hkusu/review-assign-action@5bee595fdb9765d4a0bd35724b6302fa15569158 # v1.4.0
+      - uses: hkusu/review-assign-action@v1.4.0
         with:
           reviewers: ${{ vars.REVIEWERS }}
           max-num-of-reviewers: 2
