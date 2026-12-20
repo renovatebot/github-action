@@ -52,7 +52,7 @@
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "semantic-release": "25.0.9",
     "typescript": "5.9.3"
   },
