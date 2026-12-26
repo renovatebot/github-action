@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  RENOVATE_VERSION: 45.53.0 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
+  RENOVATE_VERSION: 45.54.0 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
 
 jobs:
   prepare:
@@ -146,7 +146,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     container:
-      image: ghcr.io/renovatebot/renovate:45.53.0@sha256:f547723781f99f299128c8797ac3fb903648c98892f0e69e34c04c6c73a4b872
+      image: ghcr.io/renovatebot/renovate:45.54.0@sha256:0e6d2c69e4c0d6c6abfa5912bd50034d7a44a8ca75f188719b975b03c88b1e3c
       # github hosted runners are running as `1001:127` (ubuntu:docker)
       options: -u 1001:0 --group-add 1000 --group-add 12021 --group-add 127
 
