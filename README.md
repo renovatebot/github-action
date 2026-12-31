@@ -339,7 +339,7 @@ If you want to use the Renovate Action on a GitHub Enterprise instance you have 
 Instead of using a Personal Access Token (PAT) that is tied to a particular user you can use a [GitHub App](https://docs.github.com/en/developers/apps/building-github-apps) where permissions can be even better tuned.
 [Create a new app](https://docs.github.com/en/developers/apps/creating-a-github-app) and configure the app permissions and your `config.js` as described in the [Renovate documentation](https://docs.renovatebot.com/modules/platform/github/#running-as-a-github-app).
 
-Generate and download a new private key for the app, adding the contents of the downloaded `.pem` file to _Secrets_ (repository settings) with the name `private_key` and app ID as a secret with name `app_id`.
+Generate and download a new private key for the app, adding the contents of the downloaded `.pem` file to _Secrets_ (repository settings) with the name `private_key` and client ID as a secret with name `client_id`.
 
 Adjust your Renovate configuration file to specify the username of your bot.
 
@@ -362,10 +362,10 @@ jobs:
     steps:
       - name: Get token
         id: get_token
-        uses: actions/create-github-app-token@v1
+        uses: uses: actions/create-github-app-token@v3
         with:
           private-key: ${{ secrets.private_key }}
-          app-id: ${{ secrets.app_id }}
+          client-id: ${{ secrets.client_id }}
           owner: ${{ github.repository_owner }}
           repositories: 'repo1,repo2'
 
